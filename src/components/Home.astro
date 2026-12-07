@@ -144,7 +144,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
               <span class="pill pill-outline">{p.meta}</span>
             </div>
             <h3 class="feature-title">
-              {p.logo && <img src={p.logo} alt="" width="36" height="36" />}
+              {p.logo && <img src={p.logo} alt="" aria-hidden="true" width="36" height="36" />}
               {p.title}
             </h3>
             <p class="feature-summary muted">{p.summary}</p>

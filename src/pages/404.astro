@@ -1,0 +1,38 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import SiteHeader from '~/components/SiteHeader.astro';
+import SiteFooter from '~/components/SiteFooter.astro';
+import { homePath } from '~/lib/site';
+
+// nginx serves this page with a real 404 for any address that does not exist.
+// It speaks both languages because the missing address says nothing about the visitor's.
+const locale = 'en' as const;
+const paths = { en: homePath('en'), es: homePath('es') };
+---
+
+<BaseLayout
+  {locale}
+  title="Page not found · Página no encontrada · Ismael Hurtado"
+  description="This page does not exist. Esta página no existe."
+  ogType="website"
+  noindex
+>
+  <SiteHeader {locale} {paths} variant="inner" backLabel="All work" />
+
+  <main id="main" tabindex="-1">
+    <section class="wrap cs-hero" aria-labelledby="nf-title">
+      <p class="kicker">404</p>
+      <h1 id="nf-title" class="cs-title">Page not found</h1>
+      <p class="cs-lead muted">The address may be mistyped, or the page moved.</p>
+      <p class="cs-lead muted" lang="es">
+        Página no encontrada: puede que la dirección esté mal escrita o que la página haya cambiado de sitio.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href={homePath('en')}>Go to the home page</a>
+        <a class="btn btn-ghost" href={homePath('es')} lang="es">Ir al inicio en español</a>
+      </div>
+    </section>
+  </main>
+
+  <SiteFooter {locale} showVersions={false} />
+</BaseLayout>

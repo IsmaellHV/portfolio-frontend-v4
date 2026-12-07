@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# ismaelhv.com sirve varios sitios por ruta; cada uno publica su propio sitemap.
 Sitemap: https://ismaelhv.com/sitemap-index.xml
+Sitemap: https://ismaelhv.com/tools/sitemap-index.xml
+Sitemap: https://ismaelhv.com/fastlink/sitemap-index.xml
+Sitemap: https://ismaelhv.com/notes/sitemap.xml
+Sitemap: https://ismaelhv.com/wahub/sitemap.xml

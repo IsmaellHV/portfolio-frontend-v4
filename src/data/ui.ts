@@ -34,7 +34,7 @@ export const UI_BY_LOCALE: Record<Locale, UIStrings> = {
   en: {
     metaTitle: 'Ismael Hurtado · Senior Full Stack Engineer, AI and LLM',
     metaDescription:
-      'Senior Full Stack Engineer in Lima, Peru. 10+ years building React, Node.js and TypeScript platforms, plus self-hosted LLMs and RAG. Experience, selected products and CV.',
+      'Senior Full Stack Engineer in Lima, Peru: 10+ years with React, Node.js and TypeScript, plus self-hosted LLMs and RAG. Experience, products and CV.',
     keywords:
       'ismael hurtado, senior full stack engineer, ai engineer, llm, node.js developer, react developer, nestjs, lima peru, portfolio, cv',
     skipLink: 'Skip to content',
@@ -75,7 +75,7 @@ export const UI_BY_LOCALE: Record<Locale, UIStrings> = {
   es: {
     metaTitle: 'Ismael Hurtado · Senior Full Stack Engineer, IA y LLM',
     metaDescription:
-      'Senior Full Stack Engineer en Lima, Perú. Más de 10 años construyendo plataformas con React, Node.js y TypeScript, además de LLM self-hosted y RAG. Experiencia, productos destacados y CV.',
+      'Senior Full Stack Engineer en Lima, Perú: más de 10 años con React, Node.js y TypeScript, además de LLM self-hosted y RAG. Experiencia, productos y CV.',
     keywords:
       'ismael hurtado, senior full stack engineer, ingeniero ia, llm, desarrollador node.js, desarrollador react, nestjs, lima peru, portafolio, cv',
     skipLink: 'Saltar al contenido',

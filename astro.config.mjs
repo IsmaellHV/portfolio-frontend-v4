@@ -13,6 +13,8 @@ export default defineConfig({
   prefetch: true,
   integrations: [
     sitemap({
+      // Each deploy rebuilds every page from the data files, so the build date is the date of the last change.
+      lastmod: new Date(),
       i18n: {
         defaultLocale: 'en',
         locales: { en: 'en', es: 'es' },

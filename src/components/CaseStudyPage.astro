@@ -23,7 +23,7 @@ const host = new URL(study.url).host;
   <section aria-labelledby="cs-title" class="wrap cs-hero">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span>{study.eyebrow}</p>
     <h1 id="cs-title" class="cs-title">
-      <img src={study.logo} alt="" width="64" height="64" />
+      <img src={study.logo} alt="" aria-hidden="true" width="64" height="64" />
       {study.title}
     </h1>
     <p class="cs-lead muted">{study.lead}</p>

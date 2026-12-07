@@ -32,7 +32,7 @@ export const CHATT_WORLD: Record<Locale, CaseStudy> = {
   en: {
     metaTitle: 'Chatt World case study · Ismael Hurtado',
     metaDescription:
-      "How I designed and built Chatt World, a group chat that translates every message into each reader's language: realtime with Fastify and WebSockets, a React PWA and PostgreSQL.",
+      "How I designed and built Chatt World, a group chat that translates each message into every reader's language, with Fastify, WebSockets, React and PostgreSQL.",
     backLabel: 'All work',
     eyebrow: 'Case study · Own product',
     title: 'Chatt World',
@@ -146,7 +146,7 @@ export const CHATT_WORLD: Record<Locale, CaseStudy> = {
   es: {
     metaTitle: 'Caso de estudio Chatt World · Ismael Hurtado',
     metaDescription:
-      'Cómo diseñé y construí Chatt World, un chat de grupos que traduce cada mensaje al idioma de cada lector: tiempo real con Fastify y WebSockets, una PWA en React y PostgreSQL.',
+      'Cómo diseñé y construí Chatt World, un chat de grupos que traduce cada mensaje al idioma de cada lector, con Fastify, WebSockets, React y PostgreSQL.',
     backLabel: 'Todo el trabajo',
     eyebrow: 'Caso de estudio · Producto propio',
     title: 'Chatt World',
