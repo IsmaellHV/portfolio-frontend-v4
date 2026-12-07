@@ -31,7 +31,7 @@ export interface PreviousVersion {
 export const PREVIOUS_VERSIONS: PreviousVersion[] = [
   {
     label: "v2",
-    year: "2025",
+    year: "2026",
     stack: "Astro · Tailwind",
     url: "https://v2.ismaelhv.com",
   },
