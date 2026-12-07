@@ -137,7 +137,7 @@ export const PORTFOLIO_BY_LOCALE: Record<Locale, PortfolioData> = {
       {
         company: 'Sicred Informática Ltda',
         role: 'Senior Full Stack Developer',
-        period: 'Jan 2026 to Sep 2026',
+        period: 'Jan 2026 to Nov 2026',
         place: 'Mexico · Remote',
         bullets: [
           'Built DAEFlow, the FOVISSSTE mortgage case origination platform, and a field Construction Verification system with a mobile app',
@@ -349,7 +349,7 @@ export const PORTFOLIO_BY_LOCALE: Record<Locale, PortfolioData> = {
       {
         company: 'Sicred Informática Ltda',
         role: 'Desarrollador Full Stack Senior',
-        period: 'Ene 2026 a Sep 2026',
+        period: 'Ene 2026 a Nov 2026',
         place: 'México · Remoto',
         bullets: [
           'Desarrollé DAEFlow, la plataforma de originación de expedientes hipotecarios FOVISSSTE, y el sistema de Verificación de Obra en campo con app móvil',
